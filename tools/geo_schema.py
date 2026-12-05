@@ -77,7 +77,7 @@ CENTRE = {
     "email": "cmshosanna@gmail.com",
     "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Attiégou, non loin de la Gendarmerie d'Adidomé et de l'Église Baptiste la Bénédiction",
+        "streetAddress": "Attiégou, non loin de la Gendarmerie d'Attiégou et de l'Église Baptiste la Bénédiction",
         "addressLocality": "Lomé",
         "addressRegion": "Grand Lomé",
         "addressCountry": "TG",
