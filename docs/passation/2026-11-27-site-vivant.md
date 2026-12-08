@@ -79,3 +79,14 @@ Comme l'API DeepSeek suit le format OpenAI, il suffit d'un petit ajout :
 - puis `AI_PROVIDER=deepseek` dans les variables Netlify.
 
 Cela fait environ 10 lignes, à faire dans le prochain lot. La clé doit être saisie par Gilbert dans Netlify, jamais dans une conversation.
+
+## 7. Mise à jour du 08/12/2026
+
+- **Lot en ligne :** déploiement Netlify `6b18310e`, réalisé par l'Orchestrateur V5. Il comprend la FAQ, le repère « Gendarmerie d'Attiégou Adidomé » et la pédiatrie, venus de `main`.
+- **`main` = `f3f30d0`** : avance rapide faite le 08/12, `main` correspond donc à la production.
+- **Branche `feature/site-vivant` = `54d0b93`** : seule correction mineure de la FAQ (description ≤ 160, lien CGU dans le pied de page). `verifier-site.py` : 0 échec. Elle partira avec le prochain déploiement.
+- **Règle de l'Orchestrateur V5 :** avant tout déploiement, fusionner `main` dans la branche du lot. Travailler sur une branche, vérifier sur l'aperçu Netlify, puis faire UN seul déploiement de production par étape validée.
+- **Prochain chantier (priorité de Gilbert) : la REFONTE VISUELLE** (`docs/refonte/plan-images.md`), à ouvrir dans une nouvelle branche, par exemple `refonte/icones`, partie de `main`.
+  - Étape 1, icônes Lucide (ISC), auto-hébergées, en bleu #003399. Commencer par l'en-tête et le pied de page (📞 📱 🧮 = 68 % des emojis). Ajouter un test qui vérifie qu'aucun emoji ne reste dans les pages publiques.
+  - Étape 2, photos : Gilbert a déjà des photos du centre sur sa fiche Google Business, certaines peu jolies. Il faut les récupérer en taille d'origine (Drive), les trier selon la liste des 15 du plan, et ne demander que les photos manquantes ou ratées, avec l'accord écrit des personnes reconnaissables.
+- **DeepSeek :** toujours non branché (voir le § 6).
