@@ -23,7 +23,7 @@ Le bloc archivé est ci-dessous, tel qu'il était en ligne.
   "location": {
     "@type": "MedicalClinic",
     "name": "Centre Médico-Social HOSANNA",
-    "address": {"@type": "PostalAddress", "streetAddress": "Attiégou, non loin de la Gendarmerie d'Adidomé", "addressLocality": "Lomé", "addressCountry": "TG"}
+    "address": {"@type": "PostalAddress", "streetAddress": "Attiégou, non loin de la Gendarmerie d'Attiégou Adidomé", "addressLocality": "Lomé", "addressCountry": "TG"}
   },
   "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://cmshosanna.com/octobre-rose", "availability": "https://schema.org/LimitedAvailability", "validFrom": "2026-10-07T00:00:00+00:00"},
   "organizer": {"@type": "MedicalClinic", "name": "CMS HOSANNA", "url": "https://cmshosanna.com/"},
