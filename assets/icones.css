@@ -3,3 +3,20 @@
 .ic-phone{--ic:url(/img/icones/phone.svg)}
 .ic-smartphone{--ic:url(/img/icones/smartphone.svg)}
 .ic-calculator{--ic:url(/img/icones/calculator.svg)}
+
+/* PHASE 0 : en-tête sur une ligne, repli sans JavaScript, images */
+header .nav-wrap{height:72px; padding:0; flex-wrap:nowrap; gap:12px}
+header .logo{white-space:nowrap; flex:none; font-size:1.05rem}
+header nav ul{flex-wrap:nowrap; gap:12px}
+header nav a{white-space:nowrap; font-size:.84rem}
+header .header-actions{flex:none; gap:10px !important}
+header .header-actions .btn{white-space:nowrap; padding:10px 16px; font-size:.88rem}
+header .btn-outline{min-width:max-content}
+@media (max-width:1279px){
+  header nav{position:fixed; top:72px; left:0; right:0; background:#fff; padding:20px 24px; box-shadow:0 12px 24px rgba(0,0,0,.08); transform:translateY(-130%); transition:transform .3s ease}
+  header nav.open{transform:translateY(0)}
+  header nav ul{flex-direction:column; gap:16px}
+  header .nav-toggle{display:block}
+}
+@media (max-width:680px){ header .logo span, header .logo{font-size:.95rem} header .btn-outline{display:none} }
+.photo-card picture{display:block}
