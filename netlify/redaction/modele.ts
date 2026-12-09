@@ -79,7 +79,7 @@ export const CATEGORIES = [
 
 export const PROFESSIONS = [
   "Assistant médical, clinicien", "Médecin gynécologue", "Sage-femme", "Échographiste",
-  "Infirmier ou infirmière", "Technicien de laboratoire", "Équipe médicale du CMS Hosanna",
+  "Infirmier ou infirmière", "Technicien de laboratoire", "Équipe médicale du CMS HOSANNA",
 ];
 
 const texte = (v: unknown, max = 20000) => (typeof v === "string" ? v.trim().slice(0, max) : "");

@@ -190,7 +190,7 @@ const INV_I = [
     const meta = await p.evaluate(() => ({ robots: document.querySelector('meta[name=robots]').content, bandeau: !!document.querySelector('p.brouillon'), mention: document.querySelector('form .mention').textContent, bouton: document.querySelector('.actions-outil a[href^="https://wa.me"]').textContent, avis: (document.querySelector('.avis') || {}).textContent || '' }));
     ok(meta.robots === 'noindex', nom + ' : page en noindex (indexation après relecture finale de Gilbert)');
     ok(!meta.bandeau, nom + ' : bandeau « en attente de validation » retiré');
-    ok(meta.mention === "Vos réponses sont uniquement avec vous et ne vont nulle part ailleurs. Nous comptons seulement le nombre d'utilisations, de façon anonyme.", nom + ' : phrase de confidentialité de Gilbert');
+    ok(meta.mention === "Tes réponses restent sur ton appareil.", nom + ' : phrase de confidentialité de Gilbert');
     ok(meta.bouton === 'Demander un avis (WhatsApp)', nom + ' : bouton neutre « Demander un avis (WhatsApp) »');
     ok(/^Pour un avis adapté à votre situation, faites-vous consulter par un professionnel de santé\. Si vous le souhaitez, l'équipe du CMS HOSANNA peut aussi vous répondre\.$/.test(meta.avis), nom + ' : phrase de fin neutre');
     // Parcours par étapes

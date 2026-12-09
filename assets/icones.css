@@ -27,3 +27,28 @@ header .btn-outline{min-width:max-content}
 }
 @media (max-width:680px){ header .logo span, header .logo{font-size:.95rem} header .btn-outline{display:none} }
 .photo-card picture{display:block}
+.ic-baby{--ic:url(/img/icones/baby.svg)}
+.ic-droplet{--ic:url(/img/icones/droplet.svg)}
+.ic-flask-conical{--ic:url(/img/icones/flask-conical.svg)}
+.ic-flower-2{--ic:url(/img/icones/flower-2.svg)}
+.ic-globe{--ic:url(/img/icones/globe.svg)}
+.ic-handshake{--ic:url(/img/icones/handshake.svg)}
+.ic-heart-pulse{--ic:url(/img/icones/heart-pulse.svg)}
+.ic-house{--ic:url(/img/icones/house.svg)}
+.ic-landmark{--ic:url(/img/icones/landmark.svg)}
+.ic-lock{--ic:url(/img/icones/lock.svg)}
+.ic-microscope{--ic:url(/img/icones/microscope.svg)}
+.ic-monitor{--ic:url(/img/icones/monitor.svg)}
+.ic-pencil{--ic:url(/img/icones/pencil.svg)}
+.ic-ribbon{--ic:url(/img/icones/ribbon.svg)}
+.ic-star{--ic:url(/img/icones/star.svg)}
+.ic-stethoscope{--ic:url(/img/icones/stethoscope.svg)}
+.ic-syringe{--ic:url(/img/icones/syringe.svg)}
+.ic-users{--ic:url(/img/icones/users.svg)}
+.parcours-ic .ic,.icon .ic,.pourquoi-item>span .ic,.article-ic .ic{margin:0;width:1em;height:1em;vertical-align:middle}
+.list-check .ic,.parcours-sein .ic,.eyebrow .ic,.btn .ic{margin-right:.4em}
+.ic-clock{--ic:url(/img/icones/clock.svg)}
+/* WhatsApp : logo simple, taille fixe, jamais de pastille verte */
+.parcours-wa{background:#fff !important; border:1px solid #D6DFEC; width:36px !important; height:36px !important}
+.parcours-wa img{width:22px !important; height:22px !important}
+.wa-float{background:#fff !important; color:#25D366 !important; border:1px solid #D6DFEC; box-shadow:0 8px 22px rgba(0,0,0,.16) !important; animation:none !important}
