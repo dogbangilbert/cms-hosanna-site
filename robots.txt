@@ -6,9 +6,6 @@
 User-agent: Googlebot
 User-agent: Bingbot
 Allow: /
-Disallow: /redaction
-Disallow: /octobre-rose-equipe
-Disallow: /conseils/apercu/
 
 # --- Recherche des assistants IA (affichent des réponses avec lien vers le site) ---
 User-agent: OAI-SearchBot
@@ -18,9 +15,6 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 Allow: /
-Disallow: /redaction
-Disallow: /octobre-rose-equipe
-Disallow: /conseils/apercu/
 
 # --- Entraînement des modèles d'IA ---
 # Autorisé volontairement : le contenu public du centre peut nourrir les connaissances
@@ -31,15 +25,9 @@ User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /redaction
-Disallow: /octobre-rose-equipe
-Disallow: /conseils/apercu/
 
 # --- Tous les autres robots ---
 User-agent: *
 Allow: /
-Disallow: /redaction
-Disallow: /octobre-rose-equipe
-Disallow: /conseils/apercu/
 
 Sitemap: https://cmshosanna.com/sitemap.xml
