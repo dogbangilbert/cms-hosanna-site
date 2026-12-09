@@ -3,6 +3,13 @@
 .ic-phone{--ic:url(/img/icones/phone.svg)}
 .ic-smartphone{--ic:url(/img/icones/smartphone.svg)}
 .ic-calculator{--ic:url(/img/icones/calculator.svg)}
+.ic-map-pin{--ic:url(/img/icones/map-pin.svg)}
+.ic-mail{--ic:url(/img/icones/mail.svg)}
+.ic-calendar-days{--ic:url(/img/icones/calendar-days.svg)}
+.vie-barre .ic{width:1.35em;height:1.35em;margin:0;vertical-align:middle}
+.loc-infos li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.loc-infos .ic{margin-right:0}
+.loc-infos img{width:20px;height:20px;border-radius:0;box-shadow:none;object-fit:contain}
 
 /* PHASE 0 : en-tête sur une ligne, repli sans JavaScript, images */
 header .nav-wrap{height:72px; padding:0; flex-wrap:nowrap; gap:12px}
