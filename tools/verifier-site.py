@@ -20,8 +20,8 @@ pages = sorted(p for p in glob.glob('*.html') + glob.glob('blog/*.html') if os.p
 
 # 1. Bandeau d'information : présent partout, informatif, sans chargement de mesure d'audience
 bandeau = open('assets/consent.js', encoding='utf-8').read()
-controle("J\\'ai compris" in bandeau or "J'ai compris" in bandeau, "bandeau : bouton « J'ai compris »")
-controle('/confidentialite' in bandeau, 'bandeau : lien vers la politique de confidentialité')
+controle("Plus tard" in bandeau and "wa.me/22890038313" in bandeau, "invitation : boutons « Je m'abonne » (WhatsApp) et « Plus tard »")
+controle('/confidentialite' in bandeau, 'invitation : lien vers la politique de confidentialité')
 controle('localStorage' in bandeau and 'try' in bandeau, 'bandeau : choix mémorisé, stockage protégé par try/catch')
 controle('cloudflareinsights' not in bandeau and 'createElement(\'script\')' not in bandeau, 'bandeau : ne charge aucun script de mesure')
 sans_bandeau = [p for p in pages if '/assets/consent.js' not in open(p, encoding='utf-8').read() and p != '404.html']
