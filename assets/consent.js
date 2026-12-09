@@ -11,7 +11,7 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   var box = document.createElement('div');
   box.id = 'cms-bandeau'; box.setAttribute('role','region'); box.setAttribute('aria-label','Recevoir nos conseils santé');
-  box.innerHTML = '<p><strong>Recevez nos conseils santé.</strong> Écrivez-nous sur WhatsApp : nous vous envoyons régulièrement des conseils pratiques. <a href="/confidentialite">Confidentialité</a></p><a class="cms-abo" href="https://wa.me/22890038313?text=Bonjour%20CMS%20HOSANNA%2C%20je%20souhaite%20recevoir%20vos%20conseils%20sant%C3%A9." target="_blank" rel="noopener">Je m\'abonne</a><button type="button">Plus tard</button>';
+  box.innerHTML = '<p><strong>Votre WhatsApp, votre journal santé.</strong> Conseils utiles, nouveautés médicales et campagnes gratuites ou à prix réduit à Lomé, de temps en temps. C\'est privé : personne ne voit votre numéro. <a href="/confidentialite">Confidentialité</a></p><a class="cms-abo" href="https://whatsapp.com/channel/0029Va9Cjxz17Emo12T6LN0M" target="_blank" rel="noopener">Rejoindre la chaîne</a><button type="button">Plus tard</button>';
   box.querySelector('button').addEventListener('click', function(){
     try { localStorage.setItem(KEY, '1'); } catch (e) {}
     box.remove(); document.body.classList.remove('has-bandeau');

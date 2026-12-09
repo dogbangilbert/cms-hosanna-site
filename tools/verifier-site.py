@@ -20,7 +20,7 @@ pages = sorted(p for p in glob.glob('*.html') + glob.glob('blog/*.html') if os.p
 
 # 1. Bandeau d'information : présent partout, informatif, sans chargement de mesure d'audience
 bandeau = open('assets/consent.js', encoding='utf-8').read()
-controle("Plus tard" in bandeau and "wa.me/22890038313" in bandeau, "invitation : boutons « Je m'abonne » (WhatsApp) et « Plus tard »")
+controle("Plus tard" in bandeau and "whatsapp.com/channel/0029Va9Cjxz17Emo12T6LN0M" in bandeau, "invitation : boutons « Rejoindre la chaîne » (WhatsApp) et « Plus tard »")
 controle('/confidentialite' in bandeau, 'invitation : lien vers la politique de confidentialité')
 controle('localStorage' in bandeau and 'try' in bandeau, 'bandeau : choix mémorisé, stockage protégé par try/catch')
 controle('cloudflareinsights' not in bandeau and 'createElement(\'script\')' not in bandeau, 'bandeau : ne charge aucun script de mesure')
