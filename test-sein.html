@@ -20,9 +20,6 @@
 <link rel="apple-touch-icon" href="img/favicon-180.png">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#4A90D9">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bleu:#003399; --ciel:#2C6CB0; --ciel-pale:#EAF3FC; --vert:#2E7D32; --vert-pale:#E6F3E7; --jaune:#F9A825; --jaune-pale:#FEF4DD;
@@ -30,18 +27,18 @@
 }
 *{box-sizing:border-box; margin:0; padding:0;}
 html{-webkit-text-size-adjust:100%; scroll-behavior:smooth;}
-body{font-family:'Open Sans',system-ui,sans-serif; color:var(--texte); background:var(--fond); line-height:1.6; font-size:16px;}
-h1,h2,h3,legend{font-family:'Poppins',system-ui,sans-serif; color:var(--bleu); line-height:1.25;}
+body{font-family:'Inter',system-ui,sans-serif; color:var(--texte); background:var(--fond); line-height:1.6; font-size:16px;}
+h1,h2,h3,legend{font-family:'Fraunces',system-ui,sans-serif; color:var(--bleu); line-height:1.25;}
 a{color:var(--bleu);}
 .wrap{max-width:860px; margin:0 auto; padding:0 16px;}
 header.site{background:#fff; border-bottom:1px solid var(--bord);}
 .top{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 0;}
-.logo{display:flex; align-items:center; gap:10px; text-decoration:none; font-family:'Poppins'; font-weight:800; color:var(--bleu);}
+.logo{display:flex; align-items:center; gap:10px; text-decoration:none; font-family:'Fraunces'; font-weight:800; color:var(--bleu);}
 .logo img{width:40px; height:40px; border-radius:10px; object-fit:cover;}
 .top a.tel{font-weight:700; text-decoration:none; font-size:.95rem; white-space:nowrap;}
 
 .hero{background:linear-gradient(150deg,var(--ciel) 0%,#2F6FB8 55%,var(--bleu) 100%); color:#fff; padding:36px 0 44px;}
-.ruban{display:inline-flex; gap:8px; align-items:center; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); color:#fff; font-family:'Poppins'; font-weight:700; font-size:.82rem; padding:6px 14px; border-radius:999px;}
+.ruban{display:inline-flex; gap:8px; align-items:center; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); color:#fff; font-family:'Fraunces'; font-weight:700; font-size:.82rem; padding:6px 14px; border-radius:999px;}
 .hero h1{color:#fff; font-size:clamp(1.75rem,5.5vw,2.6rem); margin:14px 0 10px;}
 .hero p{color:rgba(255,255,255,.92); font-size:1.05rem; max-width:36em;}
 .puces{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px;}
@@ -53,7 +50,7 @@ header.site{background:#fff; border-bottom:1px solid var(--bord);}
 .etapes h2{font-size:1rem; margin-bottom:10px;}
 .etapes ol{list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; counter-reset:e;}
 .etapes li{counter-increment:e; display:flex; gap:10px; font-size:.9rem; align-items:flex-start;}
-.etapes li::before{content:counter(e); flex:none; width:28px; height:28px; border-radius:50%; background:var(--ciel); color:#fff; font-family:'Poppins'; font-weight:700; display:grid; place-items:center; font-size:.85rem;}
+.etapes li::before{content:counter(e); flex:none; width:28px; height:28px; border-radius:50%; background:var(--ciel); color:#fff; font-family:'Fraunces'; font-weight:700; display:grid; place-items:center; font-size:.85rem;}
 .etapes li.ici::before{background:var(--vert);}
 .etapes b{display:block; color:var(--bleu);}
 
@@ -77,7 +74,7 @@ input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible
 .calc{background:var(--ciel-pale); border-radius:10px; padding:10px 14px; font-weight:600; color:var(--bleu); font-size:.92rem;}
 .parente{display:flex; flex-wrap:wrap; gap:8px; align-items:center; border:1.5px solid var(--bord); border-radius:12px; padding:10px;}
 .parente select{flex:1 1 200px;}
-.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; font-family:'Poppins'; font-weight:700; font-size:1rem; border:none; border-radius:999px; padding:14px 24px; cursor:pointer; text-decoration:none; text-align:center;}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; font-family:'Fraunces'; font-weight:700; font-size:1rem; border:none; border-radius:999px; padding:14px 24px; cursor:pointer; text-decoration:none; text-align:center;}
 .btn-bleu{background:var(--bleu); color:#fff;}
 .btn-ciel{background:var(--ciel); color:#fff;}
 .btn-vert{background:var(--vert); color:#fff;}
@@ -96,7 +93,7 @@ input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible
 .alerte{background:var(--rouge); color:#fff; border-radius:12px; padding:14px 16px; font-weight:600; margin-bottom:14px;}
 .alerte a{color:#fff;}
 .niveau{border-radius:14px; padding:16px 18px; margin-bottom:12px;}
-.niveau b{display:block; font-family:'Poppins'; font-size:1.45rem; line-height:1.2; margin-bottom:6px;}
+.niveau b{display:block; font-family:'Fraunces'; font-size:1.45rem; line-height:1.2; margin-bottom:6px;}
 .niveau.moyen{background:var(--vert-pale);} .niveau.moyen b{color:var(--vert);}
 .niveau.eleve{background:var(--jaune-pale); border-left:6px solid var(--jaune);} .niveau.eleve b{color:#8A5A00;}
 .niveau.tres{background:var(--rouge-pale); border-left:6px solid var(--rouge);} .niveau.tres b{color:var(--rouge);}
@@ -407,6 +404,7 @@ footer a{color:#fff;}
 }
 </script>
 <link rel="stylesheet" href="/assets/icones.css">
+<link rel="stylesheet" href="/assets/refonte.css">
 <script>document.documentElement.classList.add("js")</script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -421,7 +419,7 @@ footer a{color:#fff;}
 
 <section class="hero">
   <div class="wrap">
-    <span class="ruban">🎀 Santé des seins</span>
+    <span class="ruban"><i class="ic ic-ribbon" aria-hidden="true"></i> Santé des seins</span>
     <h1>Teste ton risque en 2 minutes</h1>
     <p>Quelques questions simples, un résultat immédiat et des conseils adaptés à votre situation. Le résultat sera revu avec vous en consultation.</p>
     <div class="puces"><span>2 minutes</span><span>Gratuit</span><span>Anonyme : vos réponses restent avec vous</span></div>
@@ -537,8 +535,8 @@ footer a{color:#fff;}
         <p>Seul un examen permet de vérifier : examen clinique des seins et, selon votre âge et votre situation, échographie ou mammographie. Si vous le souhaitez, l'équipe du CMS HOSANNA peut aussi vous répondre.</p>
         <div class="ligne">
           <a class="btn" id="r-wa" href="https://wa.me/22890038313" target="_blank" rel="noopener"><img src="/img/whatsapp.svg" alt="" width="20" height="20" style="vertical-align:-4px;margin-right:6px;flex:none">Demander un avis (WhatsApp)</a>
-          <a class="btn" href="tel:+22890038313">📞 Appeler</a>
-          <button type="button" class="btn" id="r-garder">📄 Garder mon résultat</button>
+          <a class="btn" href="tel:+22890038313"><i class="ic ic-phone" aria-hidden="true"></i> Appeler</a>
+          <button type="button" class="btn" id="r-garder"><i class="ic ic-file-text" aria-hidden="true"></i> Garder mon résultat</button>
         </div>
       </div>
       <p class="imprime">Centre Médico-Social Hosanna · Attiégou, Lomé · 90 03 83 13 / 96 65 89 89 · WhatsApp wa.me/22890038313 · cmshosanna.com<br>Information générale. Ne remplace pas une consultation.</p>
@@ -548,17 +546,17 @@ footer a{color:#fff;}
     <section class="bloc conseils">
       <h2>Conseils pour toutes les femmes</h2>
       <div class="grille">
-        <div class="conseil"><h3>🤲 Palpez vos seins chaque mois</h3>
+        <div class="conseil"><h3><i class="ic ic-hand-heart" aria-hidden="true"></i> Palpez vos seins chaque mois</h3>
           <ol><li>Quelques jours après la fin des règles (ou à date fixe après la ménopause).</li><li>Devant un miroir, bras levés : forme, peau, mamelons.</li><li>Allongée, avec trois doigts à plat, faites de petits cercles sur tout le sein, jusqu'à l'aisselle.</li><li>Pressez doucement le mamelon : rien ne doit sortir.</li></ol></div>
-        <div class="conseil"><h3>⚠️ Consultez sans attendre si</h3>
+        <div class="conseil"><h3><i class="ic ic-triangle-alert" aria-hidden="true"></i> Consultez sans attendre si</h3>
           <p>Boule dans le sein ou sous l'aisselle, peau qui se creuse ou « peau d'orange », mamelon qui rentre, écoulement (surtout avec du sang), sein qui change de forme. Au début, le cancer du sein ne fait souvent pas mal : n'attendez pas la douleur.</p></div>
-        <div class="conseil"><h3>🥗 Mangez comme chez nous</h3>
+        <div class="conseil"><h3><i class="ic ic-salad" aria-hidden="true"></i> Mangez comme chez nous</h3>
           <p>Légumes-feuilles, haricots, céréales peu transformées, fruits. Limitez les fritures, les boissons sucrées et les produits industriels de supermarché.</p></div>
-        <div class="conseil"><h3>🚶‍♀️ Bougez, surveillez votre ventre</h3>
+        <div class="conseil"><h3><i class="ic ic-footprints" aria-hidden="true"></i> Bougez, surveillez votre ventre</h3>
           <p>30 minutes de marche rapide par jour. Le surpoids, surtout la graisse du ventre, augmente le risque après la ménopause.</p></div>
-        <div class="conseil"><h3>🍶 Évitez l'alcool et le tabac</h3>
+        <div class="conseil"><h3><i class="ic ic-wine-off" aria-hidden="true"></i> Évitez l'alcool et le tabac</h3>
           <p>Même un verre par jour (bière, sodabi) augmente un peu le risque pour le sein.</p></div>
-        <div class="conseil"><h3>🤱 Allaitez si vous le pouvez</h3>
+        <div class="conseil"><h3><i class="ic ic-baby" aria-hidden="true"></i> Allaitez si vous le pouvez</h3>
           <p>L'allaitement protège un peu les seins, d'autant plus qu'il dure longtemps.</p></div>
       </div>
     </section>

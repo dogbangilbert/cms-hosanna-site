@@ -52,3 +52,28 @@ header .btn-outline{min-width:max-content}
 .parcours-wa{background:#fff !important; border:1px solid #D6DFEC; width:36px !important; height:36px !important}
 .parcours-wa img{width:22px !important; height:22px !important}
 .wa-float{background:#fff !important; color:#25D366 !important; border:1px solid #D6DFEC; box-shadow:0 8px 22px rgba(0,0,0,.16) !important; animation:none !important}
+
+.ic-activity{--ic:url(/img/icones/activity.svg)}
+.ic-apple{--ic:url(/img/icones/apple.svg)}
+.ic-award{--ic:url(/img/icones/award.svg)}
+.ic-bandage{--ic:url(/img/icones/bandage.svg)}
+.ic-bone{--ic:url(/img/icones/bone.svg)}
+.ic-brain{--ic:url(/img/icones/brain.svg)}
+.ic-check{--ic:url(/img/icones/check.svg)}
+.ic-file-text{--ic:url(/img/icones/file-text.svg)}
+.ic-footprints{--ic:url(/img/icones/footprints.svg)}
+.ic-hand-heart{--ic:url(/img/icones/hand-heart.svg)}
+.ic-heart{--ic:url(/img/icones/heart.svg)}
+.ic-hospital{--ic:url(/img/icones/hospital.svg)}
+.ic-menu{--ic:url(/img/icones/menu.svg)}
+.ic-message-circle{--ic:url(/img/icones/message-circle.svg)}
+.ic-person-standing{--ic:url(/img/icones/person-standing.svg)}
+.ic-pill{--ic:url(/img/icones/pill.svg)}
+.ic-radio{--ic:url(/img/icones/radio.svg)}
+.ic-salad{--ic:url(/img/icones/salad.svg)}
+.ic-scale{--ic:url(/img/icones/scale.svg)}
+.ic-shield-check{--ic:url(/img/icones/shield-check.svg)}
+.ic-triangle-alert{--ic:url(/img/icones/triangle-alert.svg)}
+.ic-user-round{--ic:url(/img/icones/user-round.svg)}
+.ic-utensils{--ic:url(/img/icones/utensils.svg)}
+.ic-wine-off{--ic:url(/img/icones/wine-off.svg)}

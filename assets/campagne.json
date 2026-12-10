@@ -2,7 +2,7 @@
   "_aide": "Campagne du mois. Le bandeau s'affiche en haut de toutes les pages du site du jour 'debut' au jour 'fin' inclus (dates au format AAAA-MM-JJ), puis disparaît tout seul. Pour le masquer plus tôt : \"actif\": false. Mode d'emploi : docs/campagnes/campagne-du-mois.md Les « phrases » défilent en machine à écrire (texte fixe si le visiteur a désactivé les animations).",
   "actif": true,
   "nom": "Novembre Bleu",
-  "emoji": "💙",
+  "emoji": "",
   "offre": "bilan prostate : consultation, PSA, échographie prostatique, conseils et orientation",
   "offre_courte": "bilan prostate",
   "prix": "19 500 F CFA",
@@ -18,7 +18,7 @@
   "couleur_texte": "#1A1200",
   "couleur_prix": "#003399",
   "phrases": [
-    "💙 Novembre Bleu",
+    "Novembre Bleu",
     "Bilan prostate complet",
     "19 500 F CFA au lieu de 30 000 F CFA",
     "Prenez rendez-vous"

@@ -1,0 +1,129 @@
+/* CMS HOSANNA : refonte visuelle (phase 1A). Couche commune à toutes les pages.
+   Charte conservée : #002266, #003399, #4A90D9, #F9A825, #2E7D32, fond #F5F8FC.
+   Polices Fraunces (titres) et Inter (texte), hébergées sur le site (licence SIL OFL, voir assets/fonts). */
+
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/fraunces-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url(/assets/fonts/fraunces-latin-wght-italic.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+
+:root{
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  --paper:#F5F8FC; --white:#FFFFFF;
+  --ink:#002266; --ink-2:#3A4250; --ink-3:#5B6474;
+  --action:#003399; --france:#4A90D9;
+  --sky:#E4EDF8; --sky-2:#EDF3FA; --line:#DDE5F0;
+  --orange:#F9A825; --orange-2:#E39A00; --orange-ink:#1A1200;
+  --green:#2E7D32; --deep:#002266; --deep-2:#001A4D;
+  --r:2px;
+}
+
+/* Texte et titres */
+body{font-family:var(--sans);color:var(--ink-2);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);letter-spacing:-.02em}
+body h1,body h2,body h3,body h4{font-weight:500!important}
+h1{letter-spacing:-.03em}
+.btn,.tag,.tag-left,.eyebrow,.link,label,button,input,select,textarea,small,th,td,nav a,.stars,.vie-barre,.vie-bandeau,.blog-cat,.legal-row,.form-row label{font-family:var(--sans)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px}
+
+/* En-tête */
+header{background:rgba(245,248,252,.96)!important;backdrop-filter:blur(8px);box-shadow:none!important;border-bottom:1px solid var(--line)}
+header .logo{font-family:var(--serif);font-weight:500;font-size:1.2rem;letter-spacing:-.01em;color:var(--ink);gap:12px}
+header .logo-mark{width:42px;height:42px;border-radius:50%}
+header nav a{font-family:var(--sans);font-weight:500;font-size:.84rem;color:var(--ink)}
+header nav a::after{height:1px;background:var(--action)}
+header nav a.active::after{background:var(--ink)}
+.nav-toggle{border:1px solid var(--line);background:#fff;border-radius:var(--r);width:44px;height:44px;padding:0;color:var(--ink);align-items:center;justify-content:center}
+.nav-toggle .ic{margin:0;width:22px;height:22px;vertical-align:middle}
+@media (max-width:1279px){ .nav-toggle{display:inline-flex!important} header nav{background:var(--paper)!important;border-bottom:1px solid var(--line)} }
+@media (min-width:1280px){ .nav-toggle{display:none!important} }
+
+/* Boutons : un seul bouton orange par écran, coins carrés, sans reflet */
+.btn{border-radius:var(--r);font-weight:600;letter-spacing:.01em;box-shadow:none}
+.btn:hover{transform:none}
+.btn-primary{background:var(--orange);color:var(--orange-ink);box-shadow:none}
+.btn-primary:hover{background:var(--orange-2)}
+.btn-primary::after,.btn::after{display:none!important}
+.btn-outline{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.vie-onde{display:none}
+
+/* Aucun dégradé, aucune ombre portée décorative */
+.vie-progress{display:none!important}
+.vie-bandeau{background:#C2185B!important;background-image:none!important;animation:none!important}
+.hero,.page-hero,.panel-dark,.cta-final,.card .icon,.team-avatar,.blog-thumb{background-image:none}
+.page-hero{background:var(--ink)}
+.page-hero .eyebrow{border-radius:var(--r);background:transparent}
+.card{border-radius:var(--r);box-shadow:none;border:1px solid var(--line);border-top:1px solid var(--line);background:#fff;transition:none}
+.card:hover,.testi-card:hover,.photo-card:hover,.blog-card:hover{transform:none!important;box-shadow:none!important}
+.card .icon{background:var(--sky);color:var(--action);border-radius:var(--r)}
+.card.vert .icon,.card.jaune .icon{background:var(--sky);color:var(--action)}
+.photo-card,.blog-card,.form-card,.legal-box,.hero-card{border-radius:var(--r);box-shadow:none}
+.photo-card span{background:none;color:var(--ink-3);position:static;font-weight:500;font-size:.85rem;padding:10px 0 0;display:block}
+.section-head .tag,.tag-left,.eyebrow{letter-spacing:.16em;font-size:.72rem}
+.section-head h2{letter-spacing:-.03em}
+
+/* Pied de page */
+footer{background:var(--deep-2)}
+footer h4{font-family:var(--serif)}
+.social-row a{border-radius:var(--r)}
+
+/* WhatsApp : un seul logo simple, 20 à 24 px, jamais géant */
+.wa-float{width:52px;height:52px;border-radius:var(--r);box-shadow:none;animation:none!important;background:#fff;border:1px solid var(--line);color:#25D366}
+.wa-float svg{width:24px;height:24px}
+.social-row a svg{width:20px!important;height:20px!important}
+img[src$="whatsapp.svg"]{width:22px;height:22px;max-width:24px;max-height:24px}
+
+/* Mouvement : une seule animation douce, coupée si l'appareil la refuse */
+.js .reveal{transition:opacity .5s ease,transform .5s ease}
+@media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important;scroll-behavior:auto!important} .js .reveal{opacity:1;transform:none} }
+
+/* Icônes supplémentaires (Lucide, licence ISC) */
+.ic-menu{--ic:url(/img/icones/menu.svg)}
+.ic-arrow-right{--ic:url(/img/icones/arrow-right.svg)}
+.ic-check{--ic:url(/img/icones/check.svg)}
+
+/* Décorations animées retirées (bulles, reflets) */
+.vie-bulle{display:none!important}
+.vie-haut{border-radius:var(--r);box-shadow:none}
+
+/* Pages outils : cadre visuel (colonne « À retenir » et étapes), sans toucher aux calculs ni aux textes médicaux */
+.container.outil{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) 280px;column-gap:56px;align-items:start}
+.container.outil>*{grid-column:1}
+.container.outil>.a-retenir{grid-column:2;grid-row:1/span 30;position:sticky;top:96px;border:1px solid var(--line);background:#fff;padding:24px;border-radius:var(--r)}
+.a-retenir h2{font-size:1.5rem;margin-bottom:14px}
+.a-etapes{list-style:none;counter-reset:et;margin:0 0 16px;padding:0}
+.a-etapes li{counter-increment:et;display:grid;grid-template-columns:30px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink-2)}
+.a-etapes li::before{content:"0" counter(et);font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--action);padding-top:3px}
+.a-retenir .a-note{font-size:.85rem;color:var(--ink-3);border-top:1px solid var(--line);padding-top:14px}
+.progression .barre{border-radius:0;background:var(--sky)}
+.progression .barre span{background:var(--action)!important;background-image:none!important}
+@media (max-width:960px){
+  .container.outil{display:flex;flex-direction:column;max-width:760px}
+  .container.outil>.a-retenir{position:static;order:2;margin-top:24px;grid-row:auto}
+}
+@media print{.a-retenir{display:none!important}}
+
+/* En-tête : le bouton orange est réservé à l'action principale de la page */
+.header-actions .btn-outline{border:0;padding:10px 4px;font-weight:600;background:none}
+.header-actions .btn-outline:hover{background:none;color:var(--action)}
+.header-actions .btn-primary{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.header-actions .btn-primary:hover{background:var(--ink);color:#fff}
+
+/* Icônes à la place des émojis */
+.icon .ic,.outil-ico .ic,.ic-bloc .ic,.safety-box .icon .ic{margin:0;width:1.3em;height:1.3em}
+div.ic .ic{margin:0;width:1.4em;height:1.4em}
+.outil-ico{color:var(--action)}
+.outil-carte{border-radius:var(--r)!important;box-shadow:none!important}
+header .nav-wrap{padding-left:24px;padding-right:24px}
+@media (min-width:1264px){header .nav-wrap{padding-left:32px;padding-right:32px}}
+.vie-barre,.vie-barre a,.vie-barre span{font-family:var(--sans)!important}
+.vie-barre a{font-weight:600;font-size:.78rem}
+@media (max-width:520px){
+  header .nav-wrap{padding-left:16px;padding-right:16px;gap:8px}
+  header .logo{font-size:1rem;gap:8px}
+  header .logo-mark{width:34px;height:34px}
+  header .header-actions{gap:8px!important}
+  header .header-actions .btn{padding:10px 12px;font-size:.8rem}
+  .nav-toggle{width:40px;height:40px}
+}

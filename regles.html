@@ -25,9 +25,6 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CMS HOSANNA">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bleu-fonce:#003399;
@@ -43,8 +40,8 @@
 }
 *{box-sizing:border-box; margin:0; padding:0;}
 html{scroll-behavior:smooth;}
-body{font-family:'Open Sans', sans-serif; color:var(--gris-texte); background:var(--blanc); line-height:1.6; overflow-x:hidden;}
-h1,h2,h3,h4{font-family:'Poppins', sans-serif; color:var(--bleu-fonce); line-height:1.25;}
+body{font-family:'Inter', sans-serif; color:var(--gris-texte); background:var(--blanc); line-height:1.6; overflow-x:hidden;}
+h1,h2,h3,h4{font-family:'Fraunces', sans-serif; color:var(--bleu-fonce); line-height:1.25;}
 a{color:inherit; text-decoration:none;}
 img{max-width:100%; display:block;}
 ul{list-style:none;}
@@ -54,7 +51,7 @@ ul{list-style:none;}
 /* HEADER */
 header{position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.97); backdrop-filter:blur(6px); box-shadow:0 2px 12px rgba(0,51,153,0.06);}
 .nav-wrap{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
-.logo{display:flex; align-items:center; gap:10px; font-family:'Poppins',sans-serif; font-weight:800; font-size:1.15rem; color:var(--bleu-fonce);}
+.logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces',sans-serif; font-weight:800; font-size:1.15rem; color:var(--bleu-fonce);}
 .logo-mark{width:40px; height:40px; border-radius:10px; object-fit:cover; flex-shrink:0;}
 nav ul{display:flex; gap:22px; flex-wrap:wrap;}
 nav a{font-weight:600; color:var(--bleu-fonce); font-size:0.92rem; position:relative; padding:6px 0;}
@@ -78,14 +75,14 @@ nav a:hover::after, nav a.active::after{width:100%;}
 .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center; position:relative; z-index:2;}
 .hero h1{color:#fff; font-size:clamp(2rem, 4vw, 3rem); font-weight:800; margin-bottom:20px;}
 .hero h1 span{color:var(--jaune);}
-.hero .motto{font-family:'Poppins',sans-serif; font-style:italic; font-weight:600; color:var(--jaune); font-size:1.05rem; margin-bottom:18px; opacity:0.95;}
+.hero .motto{font-family:'Fraunces',sans-serif; font-style:italic; font-weight:600; color:var(--jaune); font-size:1.05rem; margin-bottom:18px; opacity:0.95;}
 .hero p{font-size:1.06rem; color:rgba(255,255,255,0.88); max-width:520px; margin-bottom:32px;}
 .hero-actions{display:flex; gap:16px; flex-wrap:wrap;}
 .hero-card{background:#fff; border-radius:20px; padding:28px; box-shadow:0 24px 60px rgba(0,17,66,0.35); color:var(--gris-texte);}
 .hero-card h3{font-size:1.05rem; margin-bottom:16px;}
 .hero-stat{display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px dashed #e2e8f0;}
 .hero-stat:last-child{border-bottom:none;}
-.hero-stat b{color:var(--bleu-fonce); font-family:'Poppins',sans-serif;}
+.hero-stat b{color:var(--bleu-fonce); font-family:'Fraunces',sans-serif;}
 
 /* SECTIONS */
 section{padding:80px 0;}
@@ -125,7 +122,7 @@ section{padding:80px 0;}
 
 /* TEAM */
 .team-card{text-align:center; padding:28px 16px; border-radius:var(--radius); background:#fff; border:1px solid #eef1f6;}
-.team-avatar{width:76px; height:76px; border-radius:50%; margin:0 auto 16px; background:linear-gradient(135deg, var(--bleu-clair), var(--bleu-fonce)); color:#fff; display:flex; align-items:center; justify-content:center; font-family:'Poppins',sans-serif; font-weight:700; font-size:1.15rem;}
+.team-avatar{width:76px; height:76px; border-radius:50%; margin:0 auto 16px; background:linear-gradient(135deg, var(--bleu-clair), var(--bleu-fonce)); color:#fff; display:flex; align-items:center; justify-content:center; font-family:'Fraunces',sans-serif; font-weight:700; font-size:1.15rem;}
 .team-card h4{font-size:1rem; margin-bottom:4px;}
 .team-card span{font-size:0.85rem; color:var(--vert); font-weight:600;}
 
@@ -138,7 +135,7 @@ section{padding:80px 0;}
 .testi-card .stars{color:var(--jaune); margin-bottom:14px; font-size:0.95rem;}
 .testi-card p{color:rgba(255,255,255,0.9); font-size:0.95rem; margin-bottom:20px;}
 .testi-author{display:flex; align-items:center; gap:12px;}
-.testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--jaune); color:#1a1200; display:flex; align-items:center; justify-content:center; font-weight:800; font-family:'Poppins',sans-serif;}
+.testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--jaune); color:#1a1200; display:flex; align-items:center; justify-content:center; font-weight:800; font-family:'Fraunces',sans-serif;}
 .testi-author b{display:block; font-size:0.92rem;}
 .testi-author small{color:rgba(255,255,255,0.65);}
 .source-note{text-align:center; margin-top:28px; font-size:0.85rem; color:rgba(255,255,255,0.65);}
@@ -147,7 +144,7 @@ section{padding:80px 0;}
 /* BLOG */
 .blog-card{border-radius:var(--radius); overflow:hidden; border:1px solid #eef1f6; transition:transform .25s ease, box-shadow .25s ease;}
 .blog-card:hover{transform:translateY(-6px); box-shadow:var(--ombre);}
-.blog-thumb{height:140px; background:linear-gradient(135deg, var(--bleu-clair), var(--vert)); display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Poppins',sans-serif; font-weight:700; text-align:center; padding:16px; font-size:0.95rem;}
+.blog-thumb{height:140px; background:linear-gradient(135deg, var(--bleu-clair), var(--vert)); display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Fraunces',sans-serif; font-weight:700; text-align:center; padding:16px; font-size:0.95rem;}
 .blog-body{padding:22px;}
 .blog-cat{font-size:0.72rem; font-weight:700; text-transform:uppercase; color:var(--vert); letter-spacing:0.05em;}
 .blog-body h3{font-size:1rem; margin:10px 0 12px;}
@@ -242,7 +239,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
 .outil .erreur{color:#a4161a;font-weight:600;margin:6px 0 10px}
 .resultat{margin-top:22px;background:#F5F8FD;border:1px solid #D6E2F5;border-radius:16px;padding:22px}
 .resultat h2{font-size:1.25rem;margin-bottom:8px}
-.jauge{font-size:2.4rem;font-weight:800;color:#003399;font-family:'Poppins',sans-serif}
+.jauge{font-size:2.4rem;font-weight:800;color:#003399;font-family:'Fraunces',sans-serif}
 .classe{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:700;margin-left:8px;vertical-align:middle;font-size:.95rem}
 .c-maigre{background:#E0F2FE;color:#075985}.c-normal{background:#DCFCE7;color:#14532D}.c-surpoids{background:#FEF3C7;color:#78350F}.c-obese{background:#FEE2E2;color:#7F1D1D}
 .resultat ul{margin:10px 0 0 18px}.resultat li{margin-bottom:6px}
@@ -253,7 +250,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
 .imc-grand{text-align:center;margin:2px 0 14px}.imc-grand .jauge{font-size:3rem}
 .ideal{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;margin-bottom:14px}
 .ideal div{background:#003399;color:#fff;text-align:center;padding:12px 8px}.ideal div+div{border-left:1px solid rgba(255,255,255,.25)}
-.ideal span{display:block;font-size:.85rem;opacity:.9}.ideal b{display:block;font-size:1.35rem;font-family:'Poppins',sans-serif}
+.ideal span{display:block;font-size:.85rem;opacity:.9}.ideal b{display:block;font-size:1.35rem;font-family:'Fraunces',sans-serif}
 .classes{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:.95rem}
 .classes th{text-align:left;font-size:.8rem;color:#5c6577;padding:6px 10px;border-bottom:2px solid #D6E2F5}
 .classes td{padding:9px 10px;border-bottom:1px solid #E2EAF5}.classes td:first-child{white-space:nowrap;width:38%}
@@ -326,6 +323,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
 </style>
 <link rel="stylesheet" href="/assets/vie.css">
 <link rel="stylesheet" href="/assets/icones.css">
+<link rel="stylesheet" href="/assets/refonte.css">
 <script>document.documentElement.classList.add("js")</script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -354,7 +352,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
     <div class="header-actions" style="display:flex; gap:12px; align-items:center;">
       <a href="tel:+22890038313" class="btn btn-outline"><i class="ic ic-phone" aria-hidden="true"></i>90 03 83 13</a>
       <a href="/contact" class="btn btn-primary">Prendre RDV</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-controls="nav" aria-expanded="false">☰</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-controls="nav" aria-expanded="false"><i class="ic ic-menu" aria-hidden="true"></i></button>
     </div>
   </div>
 </header>
@@ -369,6 +367,15 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
 
 <section class="about">
   <div class="container outil">
+    <aside class="a-retenir" aria-label="À retenir">
+      <h2>À retenir</h2>
+      <ol class="a-etapes">
+        <li><span><b>Répondez</b> aux questions, à votre rythme.</span></li>
+        <li><span><b>Lisez</b> le résultat et ses repères.</span></li>
+        <li><b>Parlez-en</b> à un soignant si besoin.</li>
+      </ol>
+      <p class="a-note">Un repère, pas un diagnostic. Le CMS HOSANNA vous reçoit 24h/24 : <a href="tel:+22890038313">90 03 83 13</a>.</p>
+    </aside>
     <p class="alerte-haut"><b>Saignement très abondant, malaise ou forte douleur ?</b> N'attendez pas : consultez tout de suite un service de santé. Le CMS HOSANNA est ouvert 24h/24 au <a href="tel:+22890038313">90 03 83 13</a>.</p>
     <form id="f-regles" novalidate>
       <div class="progression"><p class="progression-texte" aria-live="polite"></p><div class="barre" aria-hidden="true"><span></span></div></div>

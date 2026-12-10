@@ -25,9 +25,6 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CMS HOSANNA">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -306,8 +303,8 @@
 }
 *{box-sizing:border-box; margin:0; padding:0;}
 html{scroll-behavior:smooth;}
-body{font-family:'Open Sans', sans-serif; color:var(--gris-texte); background:var(--blanc); line-height:1.6; overflow-x:hidden;}
-h1,h2,h3,h4{font-family:'Poppins', sans-serif; color:var(--bleu-fonce); line-height:1.25;}
+body{font-family:'Inter', sans-serif; color:var(--gris-texte); background:var(--blanc); line-height:1.6; overflow-x:hidden;}
+h1,h2,h3,h4{font-family:'Fraunces', sans-serif; color:var(--bleu-fonce); line-height:1.25;}
 a{color:inherit; text-decoration:none;}
 img{max-width:100%; display:block;}
 ul{list-style:none;}
@@ -317,7 +314,7 @@ ul{list-style:none;}
 /* HEADER */
 header{position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.97); backdrop-filter:blur(6px); box-shadow:0 2px 12px rgba(0,51,153,0.06);}
 .nav-wrap{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
-.logo{display:flex; align-items:center; gap:10px; font-family:'Poppins',sans-serif; font-weight:800; font-size:1.15rem; color:var(--bleu-fonce);}
+.logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces',sans-serif; font-weight:800; font-size:1.15rem; color:var(--bleu-fonce);}
 .logo-mark{width:40px; height:40px; border-radius:10px; object-fit:cover; flex-shrink:0;}
 nav ul{display:flex; gap:22px; flex-wrap:wrap;}
 nav a{font-weight:600; color:var(--bleu-fonce); font-size:0.92rem; position:relative; padding:6px 0;}
@@ -341,14 +338,14 @@ nav a:hover::after, nav a.active::after{width:100%;}
 .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center; position:relative; z-index:2;}
 .hero h1{color:#fff; font-size:clamp(2rem, 4vw, 3rem); font-weight:800; margin-bottom:20px;}
 .hero h1 span{color:var(--jaune);}
-.hero .motto{font-family:'Poppins',sans-serif; font-style:italic; font-weight:600; color:var(--jaune); font-size:1.05rem; margin-bottom:18px; opacity:0.95;}
+.hero .motto{font-family:'Fraunces',sans-serif; font-style:italic; font-weight:600; color:var(--jaune); font-size:1.05rem; margin-bottom:18px; opacity:0.95;}
 .hero p{font-size:1.06rem; color:rgba(255,255,255,0.88); max-width:520px; margin-bottom:32px;}
 .hero-actions{display:flex; gap:16px; flex-wrap:wrap;}
 .hero-card{background:#fff; border-radius:20px; padding:28px; box-shadow:0 24px 60px rgba(0,17,66,0.35); color:var(--gris-texte);}
 .hero-card h3{font-size:1.05rem; margin-bottom:16px;}
 .hero-stat{display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px dashed #e2e8f0;}
 .hero-stat:last-child{border-bottom:none;}
-.hero-stat b{color:var(--bleu-fonce); font-family:'Poppins',sans-serif;}
+.hero-stat b{color:var(--bleu-fonce); font-family:'Fraunces',sans-serif;}
 
 /* SECTIONS */
 section{padding:80px 0;}
@@ -388,7 +385,7 @@ section{padding:80px 0;}
 
 /* TEAM */
 .team-card{text-align:center; padding:28px 16px; border-radius:var(--radius); background:#fff; border:1px solid #eef1f6;}
-.team-avatar{width:76px; height:76px; border-radius:50%; margin:0 auto 16px; background:linear-gradient(135deg, var(--bleu-clair), var(--bleu-fonce)); color:#fff; display:flex; align-items:center; justify-content:center; font-family:'Poppins',sans-serif; font-weight:700; font-size:1.15rem;}
+.team-avatar{width:76px; height:76px; border-radius:50%; margin:0 auto 16px; background:linear-gradient(135deg, var(--bleu-clair), var(--bleu-fonce)); color:#fff; display:flex; align-items:center; justify-content:center; font-family:'Fraunces',sans-serif; font-weight:700; font-size:1.15rem;}
 .team-card h4{font-size:1rem; margin-bottom:4px;}
 .team-card span{font-size:0.85rem; color:var(--vert); font-weight:600;}
 
@@ -401,7 +398,7 @@ section{padding:80px 0;}
 .testi-card .stars{color:var(--jaune); margin-bottom:14px; font-size:0.95rem;}
 .testi-card p{color:rgba(255,255,255,0.9); font-size:0.95rem; margin-bottom:20px;}
 .testi-author{display:flex; align-items:center; gap:12px;}
-.testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--jaune); color:#1a1200; display:flex; align-items:center; justify-content:center; font-weight:800; font-family:'Poppins',sans-serif;}
+.testi-avatar{width:42px; height:42px; border-radius:50%; background:var(--jaune); color:#1a1200; display:flex; align-items:center; justify-content:center; font-weight:800; font-family:'Fraunces',sans-serif;}
 .testi-author b{display:block; font-size:0.92rem;}
 .testi-author small{color:rgba(255,255,255,0.65);}
 .source-note{text-align:center; margin-top:28px; font-size:0.85rem; color:rgba(255,255,255,0.65);}
@@ -410,7 +407,7 @@ section{padding:80px 0;}
 /* BLOG */
 .blog-card{border-radius:var(--radius); overflow:hidden; border:1px solid #eef1f6; transition:transform .25s ease, box-shadow .25s ease;}
 .blog-card:hover{transform:translateY(-6px); box-shadow:var(--ombre);}
-.blog-thumb{height:140px; background:linear-gradient(135deg, var(--bleu-clair), var(--vert)); display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Poppins',sans-serif; font-weight:700; text-align:center; padding:16px; font-size:0.95rem;}
+.blog-thumb{height:140px; background:linear-gradient(135deg, var(--bleu-clair), var(--vert)); display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Fraunces',sans-serif; font-weight:700; text-align:center; padding:16px; font-size:0.95rem;}
 .blog-body{padding:22px;}
 .blog-cat{font-size:0.72rem; font-weight:700; text-transform:uppercase; color:var(--vert); letter-spacing:0.05em;}
 .blog-body h3{font-size:1rem; margin:10px 0 12px;}
@@ -493,6 +490,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
 </style>
 <link rel="stylesheet" href="/assets/vie.css">
 <link rel="stylesheet" href="/assets/icones.css">
+<link rel="stylesheet" href="/assets/refonte.css">
 <script>document.documentElement.classList.add("js")</script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -521,7 +519,7 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
     <div class="header-actions" style="display:flex; gap:12px; align-items:center;">
       <a href="tel:+22890038313" class="btn btn-outline"><i class="ic ic-phone" aria-hidden="true"></i>90 03 83 13</a>
       <a href="/contact" class="btn btn-primary">Prendre RDV</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-controls="nav" aria-expanded="false">☰</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-controls="nav" aria-expanded="false"><i class="ic ic-menu" aria-hidden="true"></i></button>
     </div>
   </div>
 </header>
@@ -541,14 +539,14 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
       <h2>Consultations générales et spécialisées</h2>
     </div>
     <div class="grid-3">
-      <div class="card reveal"><div class="icon">🩺</div><h3>Médecine générale</h3><p>Consultations et suivi des maladies chroniques, prise en charge des cas complexes.</p></div>
-      <div class="card reveal"><div class="icon">🧒</div><h3>Pédiatrie</h3><p>Consultations et suivi des enfants, de la naissance à l'adolescence.</p></div>
-      <div class="card vert reveal"><div class="icon">❤️</div><h3>Cardiologie</h3><p>Consultations spécialisées sur rendez-vous, dans le cadre de partenariats médicaux.</p></div>
-      <div class="card jaune reveal"><div class="icon">🦴</div><h3>Rhumatologie</h3><p>Consultations spécialisées sur rendez-vous.</p></div>
-      <div class="card reveal"><div class="icon">🧠</div><h3>Santé mentale</h3><p>Consultations spécialisées sur rendez-vous, dans un cadre confidentiel et bienveillant.</p></div>
-      <div class="card vert reveal"><div class="icon">🗣️</div><h3>Orthophonie</h3><p>Consultations spécialisées sur rendez-vous.</p></div>
-      <div class="card reveal"><div class="icon">🏃</div><h3>Kinésithérapie</h3><p>Rééducation fonctionnelle assurée par des kinésithérapeutes d'État.</p></div>
-      <div class="card jaune reveal"><div class="icon">💊</div><h3>Pharmacie communautaire</h3><p>Délivrance de médicaments essentiels génériques et d'injectables.</p></div>
+      <div class="card reveal"><div class="icon"><i class="ic ic-stethoscope" aria-hidden="true"></i></div><h3>Médecine générale</h3><p>Consultations et suivi des maladies chroniques, prise en charge des cas complexes.</p></div>
+      <div class="card reveal"><div class="icon"><i class="ic ic-user-round" aria-hidden="true"></i></div><h3>Pédiatrie</h3><p>Consultations et suivi des enfants, de la naissance à l'adolescence.</p></div>
+      <div class="card vert reveal"><div class="icon"><i class="ic ic-heart" aria-hidden="true"></i></div><h3>Cardiologie</h3><p>Consultations spécialisées sur rendez-vous, dans le cadre de partenariats médicaux.</p></div>
+      <div class="card jaune reveal"><div class="icon"><i class="ic ic-bone" aria-hidden="true"></i></div><h3>Rhumatologie</h3><p>Consultations spécialisées sur rendez-vous.</p></div>
+      <div class="card reveal"><div class="icon"><i class="ic ic-brain" aria-hidden="true"></i></div><h3>Santé mentale</h3><p>Consultations spécialisées sur rendez-vous, dans un cadre confidentiel et bienveillant.</p></div>
+      <div class="card vert reveal"><div class="icon"><i class="ic ic-message-circle" aria-hidden="true"></i></div><h3>Orthophonie</h3><p>Consultations spécialisées sur rendez-vous.</p></div>
+      <div class="card reveal"><div class="icon"><i class="ic ic-person-standing" aria-hidden="true"></i></div><h3>Kinésithérapie</h3><p>Rééducation fonctionnelle assurée par des kinésithérapeutes d'État.</p></div>
+      <div class="card jaune reveal"><div class="icon"><i class="ic ic-pill" aria-hidden="true"></i></div><h3>Pharmacie communautaire</h3><p>Délivrance de médicaments essentiels génériques et d'injectables.</p></div>
     </div>
   </div>
 </section>
@@ -560,10 +558,10 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
       <span class="tag-left">Santé de la femme</span>
       <h2>Gynécologie &amp; Maternité</h2>
       <div class="grid-2" style="margin-top:20px;">
-        <div class="card reveal"><div class="icon">🤰</div><h3>Suivi de grossesse</h3><p>Consultations prénatales et postnatales, accompagnement jusqu'à l'accouchement. <a href="/grossesse" class="link">En savoir plus →</a></p></div>
-        <div class="card vert reveal"><div class="icon">🩺</div><h3>Consultations gynécologiques</h3><p>Diagnostic et suivi, dans un cadre confidentiel et rassurant.</p></div>
+        <div class="card reveal"><div class="icon"><i class="ic ic-baby" aria-hidden="true"></i></div><h3>Suivi de grossesse</h3><p>Consultations prénatales et postnatales, accompagnement jusqu'à l'accouchement. <a href="/grossesse" class="link">En savoir plus →</a></p></div>
+        <div class="card vert reveal"><div class="icon"><i class="ic ic-stethoscope" aria-hidden="true"></i></div><h3>Consultations gynécologiques</h3><p>Diagnostic et suivi, dans un cadre confidentiel et rassurant.</p></div>
       </div>
-      <div class="card jaune reveal" style="margin-top:20px;"><div class="icon">📅</div><h3>Planification familiale</h3><p>Conseil et accompagnement sur les méthodes disponibles (hors méthodes chirurgicales).</p></div>
+      <div class="card jaune reveal" style="margin-top:20px;"><div class="icon"><i class="ic ic-calendar-days" aria-hidden="true"></i></div><h3>Planification familiale</h3><p>Conseil et accompagnement sur les méthodes disponibles (hors méthodes chirurgicales).</p></div>
     </div>
   </div>
 </section>
@@ -575,10 +573,10 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
       <h2>Un plateau technique complet</h2>
       <p style="color:#5b6474; margin-bottom:20px;">Le CMS HOSANNA dispose d'un service complet de bilans de santé, pilier de son activité.</p>
       <div class="grid-2">
-        <div class="card reveal"><div class="icon">🧪</div><h3>Laboratoire d'analyses</h3><p>Analyses courantes et spécialisées sur place. <a href="/laboratoire" class="link">En savoir plus →</a></p></div>
-        <div class="card vert reveal"><div class="icon">📡</div><h3>Échographie</h3><p>Générale et spécialisée, sur rendez-vous. <a href="/echographie" class="link">En savoir plus →</a></p></div>
+        <div class="card reveal"><div class="icon"><i class="ic ic-flask-conical" aria-hidden="true"></i></div><h3>Laboratoire d'analyses</h3><p>Analyses courantes et spécialisées sur place. <a href="/laboratoire" class="link">En savoir plus →</a></p></div>
+        <div class="card vert reveal"><div class="icon"><i class="ic ic-radio" aria-hidden="true"></i></div><h3>Échographie</h3><p>Générale et spécialisée, sur rendez-vous. <a href="/echographie" class="link">En savoir plus →</a></p></div>
       </div>
-      <div class="card jaune reveal" style="margin-top:20px;"><div class="icon">💓</div><h3>Électrocardiogramme (ECG)</h3><p>ECG au repos avec interprétation médicale assurée.</p></div>
+      <div class="card jaune reveal" style="margin-top:20px;"><div class="icon"><i class="ic ic-activity" aria-hidden="true"></i></div><h3>Électrocardiogramme (ECG)</h3><p>ECG au repos avec interprétation médicale assurée.</p></div>
     </div>
     <div class="photo-card" style="align-self:stretch;"><img loading="lazy" src="img/collage-soins.jpg" alt="Laboratoire et suivi de santé au CMS HOSANNA" style="height:100%; min-height:340px;"><span>Laboratoire, suivi de grossesse &amp; bilans</span></div>
   </div>
@@ -595,8 +593,8 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
     <div class="panel-dark">
       <h3>Deux activités phares à découvrir</h3>
       <ul class="list-check">
-        <li>👨‍👩‍👧 <a href="/infertilite" style="color:#fff;">Infertilité du couple →</a></li>
-        <li>🎗️ <a href="/pvvih" style="color:#fff;">Prise en charge PVVIH →</a></li>
+        <li><i class="ic ic-users" aria-hidden="true"></i> <a href="/infertilite" style="color:#fff;">Infertilité du couple →</a></li>
+        <li><i class="ic ic-ribbon" aria-hidden="true"></i> <a href="/pvvih" style="color:#fff;">Prise en charge PVVIH →</a></li>
       </ul>
     </div>
   </div>
@@ -609,8 +607,8 @@ footer{background:#001a4d; color:rgba(255,255,255,0.8); padding:56px 0 24px;}
       <h2>Médecine de famille, soins à domicile et téléconsultation</h2>
       <p style="color:#5b6474; margin-bottom:20px;">Parce que tous les patients ne peuvent pas toujours se déplacer, le suivi médical s'adapte à chacun.</p>
       <div class="grid-2">
-        <div class="card reveal"><div class="icon">🏠</div><h3>Médecine de famille</h3><p>Un suivi médical global et continu pour chaque membre du foyer.</p></div>
-        <div class="card vert reveal"><div class="icon">🧑‍⚕️</div><h3>Soins à domicile</h3><p>Consultations et soins infirmiers directement chez le patient. <a href="/teleconsultation" class="link">En savoir plus →</a></p></div>
+        <div class="card reveal"><div class="icon"><i class="ic ic-house" aria-hidden="true"></i></div><h3>Médecine de famille</h3><p>Un suivi médical global et continu pour chaque membre du foyer.</p></div>
+        <div class="card vert reveal"><div class="icon"><i class="ic ic-stethoscope" aria-hidden="true"></i></div><h3>Soins à domicile</h3><p>Consultations et soins infirmiers directement chez le patient. <a href="/teleconsultation" class="link">En savoir plus →</a></p></div>
       </div>
     </div>
     <div class="photo-card"><img loading="lazy" src="img/teleconsultation.jpg" alt="Téléconsultation médicale CMS HOSANNA, disponible 7j/7" style="height:340px;"><span>Téléconsultation disponible 7j/7</span></div>

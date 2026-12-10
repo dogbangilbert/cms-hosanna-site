@@ -102,14 +102,14 @@
       var ul = document.createElement('ul');
       items.forEach(function (it) {
         var li = document.createElement('li'), a = document.createElement('a');
-        a.href = it[0]; a.textContent = ico + ' ' + it[1];
+        a.href = it[0]; var ic = document.createElement('i'); ic.className = 'ic ic-' + ico; ic.setAttribute('aria-hidden', 'true'); a.appendChild(ic); a.appendChild(document.createTextNode(it[1]));
         a.addEventListener('click', function () { if (window.hosannaCompte) window.hosannaCompte('lien_lire_aussi'); });
         li.appendChild(a); ul.appendChild(li);
       });
       bloc.appendChild(ul);
     }
-    groupe('À lire aussi', liste, '📖');
-    groupe(estOutil ? 'Autre outil utile' : 'Faites le point avec notre outil gratuit', outils, '🧮');
+    groupe('À lire aussi', liste, 'book-open');
+    groupe(estOutil ? 'Autre outil utile' : 'Faites le point avec notre outil gratuit', outils, 'calculator');
 
     var st = document.createElement('style');
     st.textContent = '.lire-aussi{max-width:760px;margin:28px auto;padding:20px 22px;background:#F5F8FD;border:1px solid #D6E2F5;border-left:5px solid #003399;border-radius:14px}' +
