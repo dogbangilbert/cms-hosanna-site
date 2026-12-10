@@ -1,0 +1,91 @@
+/* CMS HOSANNA : pages intérieures (refonte phase 1B). Charge après refonte.css.
+   Même système que l'accueil : fond clair, filets fins, titres Fraunces, orange réservé à l'action principale.
+   Aucune couleur nouvelle. Ne change aucun texte. */
+
+/* Bandeau de titre : clair, sobre, sans dégradé */
+.page-hero{background:var(--paper)!important;color:var(--ink-2);padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.page-hero .eyebrow{display:flex;align-items:center;gap:12px;border:0;padding:0;margin-bottom:24px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--action);font-weight:600;background:none}
+.page-hero .eyebrow::before{content:"";width:26px;height:1px;background:var(--france)}
+.page-hero h1{color:var(--ink);font-size:clamp(36px,4.6vw,60px);line-height:1.04;font-weight:400!important;max-width:20ch;margin-bottom:22px}
+.page-hero p{color:var(--ink-2);font-size:18px;line-height:1.6;max-width:56ch}
+
+/* Sections : alternance fond clair et blanc, séparées par un filet */
+section{padding:84px 0}
+section.about,section.contact{background:var(--white);border-top:1px solid var(--line)}
+section.contact{background:var(--paper)}
+.section-head{text-align:left;margin:0 0 44px;max-width:64ch}
+.section-head .tag,.tag-left{color:var(--ink-3);font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.section-head h2,.split h2,.container>h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;letter-spacing:-.03em}
+.section-head p{color:var(--ink-2);font-size:15.5px}
+.split{gap:64px;align-items:start}
+.split p{max-width:58ch}
+
+/* Cartes : liste à filets, sans cadre ni ombre */
+.grid-3,.grid-2,.grid-4{gap:0 56px}
+.grid-2 .card,.grid-3 .card,.grid-4 .card,.split .card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0;display:grid;grid-template-columns:44px 1fr;column-gap:16px;align-items:start}
+.card .icon{grid-row:1/span 3;width:40px;height:40px;margin:0;background:var(--sky)!important;color:var(--action)!important;border-radius:var(--r);font-size:1rem}
+.card h3{font-size:22px;line-height:1.25;font-weight:400!important;margin:0 0 6px}
+.card p{font-size:14px;line-height:1.55;color:var(--ink-2);margin:0}
+.card a.link{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600;color:var(--action);border-bottom:1px solid var(--line);padding-bottom:2px}
+.card a.link:hover{text-decoration:none;border-bottom-color:var(--action)}
+.split .grid-2{margin-top:20px}
+.split .card[style]{margin-top:0!important}
+
+/* Photos légendées */
+.photo-card{box-shadow:none;border-radius:0;overflow:visible;background:none}
+.photo-card img{border-radius:0;background:var(--sky-2)}
+.photo-card span{font-family:var(--serif);font-style:italic;font-size:13.5px;color:var(--ink-3);padding-top:11px}
+
+/* Encadré foncé : aplat bleu de la charte */
+.panel-dark{background:var(--deep)!important;border-radius:var(--r);padding:36px}
+.panel-dark h3{font-size:24px;line-height:1.2;font-weight:400!important;color:var(--paper);margin-bottom:14px}
+.list-check li{font-weight:500;font-size:15px;color:#E4EDF8;border-bottom:1px solid rgba(255,255,255,.16);padding:12px 0}
+.list-check li .ic{color:var(--sky);flex:0 0 auto;margin:3px 0 0}
+.list-check a{color:#fff!important;border-bottom:1px solid rgba(255,255,255,.3)}
+.list-check a:hover{text-decoration:none;border-bottom-color:#fff}
+
+/* Mots-clés */
+.value-tags span{border-radius:var(--r);background:var(--white);border:1px solid var(--line);font-weight:500;color:var(--ink);font-size:.82rem;padding:7px 14px}
+
+/* Appel final : texte seul, centré */
+section[style*="text-align:center"]{background:var(--white);border-top:1px solid var(--line)}
+
+/* Contact */
+.info-row{border-bottom:1px solid var(--line);gap:18px}
+.info-icon{border-radius:var(--r);background:var(--sky);border:0;color:var(--action)}
+.info-row h4{font-family:var(--sans);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600;margin-bottom:4px}
+.info-row a,.info-row span{font-size:15px;color:var(--ink)}
+.whatsapp-cta,.maps-cta{border-radius:var(--r);background:transparent;border:1px solid var(--ink);color:var(--ink);padding:12px 20px;font-weight:600;font-size:14px;gap:10px}
+.whatsapp-cta:hover,.maps-cta:hover{background:var(--ink);color:#fff;text-decoration:none}
+.whatsapp-cta img{width:20px;height:20px}
+.form-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);box-shadow:none;padding:36px}
+.form-card h3{font-size:26px;font-weight:400!important}
+.form-row label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.form-row input,.form-row select,.form-row textarea{border-radius:var(--r);border:1px solid var(--line);background:var(--white);color:var(--ink)}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:2px solid var(--action);outline-offset:1px}
+.form-submit{border-radius:var(--r)}
+
+/* Questions fréquentes : réponses séparées par des filets */
+.legal-box{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:26px 0;margin-top:0!important}
+.legal-box:last-of-type{border-bottom:1px solid var(--line)}
+.legal-box h2,.legal-box h3{font-size:24px!important;line-height:1.25;font-weight:400!important;margin-bottom:10px}
+.legal-box p{font-size:15px!important;line-height:1.7!important;color:var(--ink-2);max-width:62ch}
+.legal-box a{color:var(--action);border-bottom:1px solid var(--line)}
+.legal-box a:hover{text-decoration:none;border-bottom-color:var(--action)}
+
+@media (max-width:960px){
+  section{padding:64px 0}
+  .page-hero{padding:48px 0 40px}
+  .page-hero p{font-size:16.5px}
+  .split{gap:40px}
+  .grid-3,.grid-2,.grid-4{gap:0 32px}
+}
+@media (max-width:680px){
+  section{padding:52px 0}
+  .grid-3,.grid-2,.grid-4{gap:0}
+  .panel-dark{padding:28px 22px}
+  .form-card{padding:24px 18px}
+}
+
+.split h2,.container>h2{margin-bottom:16px}
+.section-head h2{margin-bottom:12px}

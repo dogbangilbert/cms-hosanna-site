@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère les aperçus HTML autonomes dans docs/apercu/ (accueil, outils, prostate, faq, contact).
+"""Génère les aperçus HTML autonomes dans docs/apercu/ (accueil, outils, prostate, faq, contact, services, infertilite, pvvih).
 Chaque aperçu tient dans un seul fichier : CSS, scripts, polices, icônes et images sont intégrés
 (data URI). Les liens pointent vers https://cmshosanna.com/…. Auteur : Gilbert DOGBAN.
 Usage : python3 tools/generer-apercus.py"""
@@ -7,7 +7,7 @@ import base64, mimetypes, os, re
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://cmshosanna.com'
-PAGES = {'accueil': 'index.html', 'outils': 'outils.html', 'prostate': 'prostate.html', 'faq': 'faq.html', 'contact': 'contact.html'}
+PAGES = {'accueil': 'index.html', 'outils': 'outils.html', 'prostate': 'prostate.html', 'faq': 'faq.html', 'contact': 'contact.html', 'services': 'services.html', 'infertilite': 'infertilite.html', 'pvvih': 'pvvih.html'}
 
 def data_uri(chemin):
     p = os.path.join(RACINE, chemin.lstrip('/'))
