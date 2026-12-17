@@ -127,3 +127,6 @@ header .nav-wrap{padding-left:24px;padding-right:24px}
   header .header-actions .btn{padding:10px 12px;font-size:.8rem}
   .nav-toggle{width:40px;height:40px}
 }
+
+/* Invitation WhatsApp : sur téléphone, laisser la place à la bulle du chatbot (coin bas droit) */
+@media (max-width:760px){ #cms-bandeau{padding-right:76px!important} }

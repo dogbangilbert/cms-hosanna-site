@@ -89,3 +89,17 @@ section[style*="text-align:center"]{background:var(--white);border-top:1px solid
 
 .split h2,.container>h2{margin-bottom:16px}
 .section-head h2{margin-bottom:12px}
+
+/* Pages à bandeau sombre propre (test du sein, Octobre rose) : aplat bleu de la charte à la place du dégradé retiré */
+.hero{background:var(--deep)!important;background-image:none!important}
+/* Équipe (à propos) et vignettes du blog : pastille claire à la place du dégradé retiré */
+.team-avatar{background:var(--sky)!important;color:var(--action)!important}
+.blog-thumb{background:var(--sky)!important;color:var(--ink)!important}
+
+/* Octobre rose : pastilles de la bande « inclus » (l'icône héritait du fond rose pâle de sa pastille et disparaissait) */
+.inclus div.ic .ic{background-color:var(--rose)!important;width:22px;height:22px;border-radius:0;margin:0}
+/* Télécharger l'application : bouton carré, étapes et appel final sans dégradé */
+.hero-download-btn{border-radius:var(--r)!important;box-shadow:none!important;background:var(--orange)!important}
+.hero-download-btn .ic{margin:0}
+.step-num{background:var(--action)!important;background-image:none!important}
+.cta-bottom{background:var(--deep)!important;background-image:none!important;border-radius:var(--r)!important}

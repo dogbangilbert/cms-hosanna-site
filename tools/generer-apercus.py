@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère les aperçus HTML autonomes dans docs/apercu/ (accueil, outils, prostate, faq, contact, services, infertilite, pvvih).
+"""Génère les aperçus HTML autonomes dans docs/apercu/ (les 23 pages refaites).
 Chaque aperçu tient dans un seul fichier : CSS, scripts, polices, icônes et images sont intégrés
 (data URI). Les liens pointent vers https://cmshosanna.com/…. Auteur : Gilbert DOGBAN.
 Usage : python3 tools/generer-apercus.py"""
@@ -7,7 +7,13 @@ import base64, mimetypes, os, re
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://cmshosanna.com'
-PAGES = {'accueil': 'index.html', 'outils': 'outils.html', 'prostate': 'prostate.html', 'faq': 'faq.html', 'contact': 'contact.html', 'services': 'services.html', 'infertilite': 'infertilite.html', 'pvvih': 'pvvih.html'}
+PAGES = {'accueil': 'index.html', 'outils': 'outils.html', 'prostate': 'prostate.html', 'faq': 'faq.html', 'contact': 'contact.html',
+         'services': 'services.html', 'infertilite': 'infertilite.html', 'pvvih': 'pvvih.html',
+         'apropos': 'apropos.html', 'temoignages': 'temoignages.html', 'blog': 'blog.html', 'test-sein': 'test-sein.html',
+         'octobre-rose': 'octobre-rose.html', 'telecharger': 'telecharger.html', 'grossesse': 'grossesse.html',
+         'laboratoire': 'laboratoire.html', 'echographie': 'echographie.html', 'teleconsultation': 'teleconsultation.html',
+         'imc': 'imc.html', 'date-accouchement': 'date-accouchement.html', 'fecondite': 'fecondite.html',
+         'regles': 'regles.html', 'infertilite-test': 'infertilite-test.html'}
 
 def data_uri(chemin):
     p = os.path.join(RACINE, chemin.lstrip('/'))
@@ -34,6 +40,8 @@ def absolu(url):
 
 def fabriquer(nom, fichier):
     t = lire(fichier)
+    # le chatbot (service externe) n'est pas intégré aux aperçus autonomes
+    t = re.sub(r'<!-- Chatbot Biassé : début -->.*?<!-- Chatbot Biassé : fin -->\n?', '', t, flags=re.S)
     # feuilles de style
     def feuille(m):
         href = m.group(1)
