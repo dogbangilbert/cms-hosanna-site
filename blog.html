@@ -759,5 +759,23 @@ if ("serviceWorker" in navigator) {
 <script src="/assets/vie.js" defer></script>
 <script src="/assets/compteur.js" defer></script>
 <script src="/assets/consent.js" defer></script>
+<!-- Chatbot Biassé : début -->
+<link rel="stylesheet" href="https://storage.googleapis.com/mychatbot-widget-assets/v1/style.css">
+<script src="https://storage.googleapis.com/mychatbot-widget-assets/v1/widget.js"></script>
+<div id="my-chat-widget-container"></div>
+<script>
+MyChatBot.mount('#my-chat-widget-container', {
+  account_id: "15102ec2-333e-4c61-9c5c-c9bf48d84cd8",
+  widget_id: "cmshosanna-site",
+  api_url: "https://api.mychatbot.app",
+  assistant_name: "Biassé",
+  color: "#003399",
+  lang: "en",
+  ad_widget_title: "Biassé, assistant HOSANNA",
+  ad_widget_description: "Posez votre question, jour et nuit",
+  ad_popup_messages: ["Bonjour, je suis Biassé ! Une question sur votre santé ou un rendez-vous ? Écrivez-moi."]
+});
+</script>
+<!-- Chatbot Biassé : fin -->
 </body>
 </html>

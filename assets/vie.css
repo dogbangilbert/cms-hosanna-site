@@ -162,3 +162,7 @@ header.vie-scrolled .nav-wrap{padding-top:8px; padding-bottom:8px;}
 .vie-bandeau.vie-anime .vie-long,.vie-bandeau.vie-anime .vie-court{display:none !important;}
 .vie-machine{display:inline-block;min-height:1.3em;font-weight:700;}
 .vie-machine::after{content:"";display:inline-block;width:2px;height:1em;margin-left:3px;vertical-align:-2px;background:currentColor;opacity:.6;}
+
+/* Chatbot Biassé : la bulle MyChatBot occupe le coin bas droit ; on décale les boutons du site pour ne rien cacher */
+.wa-float{right:84px}
+@media (max-width:760px){ body.vie-avec-barre .vie-haut{right:auto; left:16px} }
