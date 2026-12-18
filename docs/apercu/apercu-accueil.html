@@ -421,6 +421,22 @@ header .nav-wrap{padding-left:24px;padding-right:24px}
 
 /* Invitation WhatsApp : sur téléphone, laisser la place à la bulle du chatbot (coin bas droit) */
 @media (max-width:760px){ #cms-bandeau{padding-right:76px!important} }
+
+/* En-tête sur une seule ligne dès 1280 px : le menu compte plus d'entrées (Gynécologie, Infertilité, PVVIH) */
+@media (min-width:1280px){
+  header .container.nav-wrap{max-width:none}
+  header .nav-wrap nav ul{gap:12px}
+  header .nav-wrap nav ul a{font-size:.8rem}
+}
+@media (min-width:1280px) and (max-width:1599px){
+  header .header-actions .btn.btn-outline{font-size:0;padding:10px 8px}
+  header .header-actions .btn.btn-outline .ic{font-size:18px;margin:0}
+}
+@media (min-width:1280px) and (max-width:1365px){
+  header .nav-wrap nav ul{gap:9px}
+  header .nav-wrap nav ul a{font-size:.76rem}
+  header .container.nav-wrap{padding-left:20px;padding-right:20px;gap:12px}
+}
 </style>
 <style>/* CMS HOSANNA : page d'accueil (refonte phase 1A). Charge après refonte.css. */
 *{box-sizing:border-box;margin:0;padding:0}
@@ -894,7 +910,8 @@ header .btn-outline{min-width:max-content}
       <ul>
         <li><a href="https://cmshosanna.com/" class="active">Accueil</a></li>
         <li><a href="https://cmshosanna.com/services">Nos services</a></li>
-        <li><a href="https://cmshosanna.com/infertilite">Infertilité</a></li>
+        <li><a href="https://cmshosanna.com/gynecologie">Gynécologie et grossesse</a></li>
+        <li><a href="https://cmshosanna.com/infertilite">Infertilité du couple</a></li>
         <li><a href="https://cmshosanna.com/pvvih">PVVIH</a></li>
         <li><a href="https://cmshosanna.com/apropos">Le centre</a></li>
         <li><a href="https://cmshosanna.com/temoignages">Témoignages</a></li>
@@ -974,7 +991,7 @@ header .btn-outline{min-width:max-content}
       <div class="svc-layout">
         <div class="svc-list">
           <article class="svc reveal"><span class="n">01</span><div><h3>Médecine générale</h3><p>Consultations, suivi des maladies chroniques, prise en charge des cas complexes.</p><a href="https://cmshosanna.com/services">En savoir plus</a></div></article>
-          <article class="svc reveal"><span class="n">02</span><div><h3>Gynécologie et maternité</h3><p>Suivi de grossesse, planification familiale, consultations prénatales et postnatales.</p><a href="https://cmshosanna.com/grossesse">En savoir plus</a></div></article>
+          <article class="svc reveal"><span class="n">02</span><div><h3>Gynécologie et maternité</h3><p>Suivi de grossesse, planification familiale, consultations prénatales et postnatales.</p><a href="https://cmshosanna.com/gynecologie">En savoir plus</a></div></article>
           <article class="svc reveal"><span class="n">03</span><div><h3>Infertilité du couple</h3><p>Bilans et accompagnement de l'infertilité féminine et masculine, sans pression ni fausses promesses.</p><a href="https://cmshosanna.com/infertilite">Découvrir</a></div></article>
           <article class="svc reveal"><span class="n">04</span><div><h3>Prise en charge PVVIH</h3><p>Dépistage, conseil post-test confidentiel, suivi global des personnes vivant avec le VIH.</p><a href="https://cmshosanna.com/pvvih">Découvrir</a></div></article>
           <article class="svc reveal"><span class="n">05</span><div><h3>Bilans de santé et laboratoire</h3><p>Bilans complets et analyses biomédicales, avec un laboratoire sur place.</p><a href="https://cmshosanna.com/laboratoire">En savoir plus</a></div></article>
@@ -1087,7 +1104,8 @@ header .btn-outline{min-width:max-content}
         <h4>Navigation</h4>
         <ul>
           <li><a href="https://cmshosanna.com/services">Nos services</a></li>
-          <li><a href="https://cmshosanna.com/infertilite">Infertilité</a></li>
+          <li><a href="https://cmshosanna.com/gynecologie">Gynécologie et grossesse</a></li>
+        <li><a href="https://cmshosanna.com/infertilite">Infertilité du couple</a></li>
           <li><a href="https://cmshosanna.com/pvvih">PVVIH</a></li>
           <li><a href="https://cmshosanna.com/blog">Blog santé</a></li>
           <li><a href="https://cmshosanna.com/contact">Contact</a></li>

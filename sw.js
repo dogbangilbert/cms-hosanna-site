@@ -3,10 +3,11 @@
 // des pages déjà visitées pour un accès plus rapide et un minimum
 // de tolérance hors-ligne (pas de données patient stockées ici).
 
-const CACHE_NAME = "cms-hosanna-v7";
+const CACHE_NAME = "cms-hosanna-v8";
 const OFFLINE_URLS = [
   "/",
   "/services",
+  "/gynecologie",
   "/infertilite",
   "/pvvih",
   "/apropos",

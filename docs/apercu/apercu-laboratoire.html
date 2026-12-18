@@ -872,6 +872,22 @@ header .nav-wrap{padding-left:24px;padding-right:24px}
 
 /* Invitation WhatsApp : sur téléphone, laisser la place à la bulle du chatbot (coin bas droit) */
 @media (max-width:760px){ #cms-bandeau{padding-right:76px!important} }
+
+/* En-tête sur une seule ligne dès 1280 px : le menu compte plus d'entrées (Gynécologie, Infertilité, PVVIH) */
+@media (min-width:1280px){
+  header .container.nav-wrap{max-width:none}
+  header .nav-wrap nav ul{gap:12px}
+  header .nav-wrap nav ul a{font-size:.8rem}
+}
+@media (min-width:1280px) and (max-width:1599px){
+  header .header-actions .btn.btn-outline{font-size:0;padding:10px 8px}
+  header .header-actions .btn.btn-outline .ic{font-size:18px;margin:0}
+}
+@media (min-width:1280px) and (max-width:1365px){
+  header .nav-wrap nav ul{gap:9px}
+  header .nav-wrap nav ul a{font-size:.76rem}
+  header .container.nav-wrap{padding-left:20px;padding-right:20px;gap:12px}
+}
 </style>
 <style>/* CMS HOSANNA : pages intérieures (refonte phase 1B). Charge après refonte.css.
    Même système que l'accueil : fond clair, filets fins, titres Fraunces, orange réservé à l'action principale.
@@ -978,6 +994,9 @@ section[style*="text-align:center"]{background:var(--white);border-top:1px solid
 .hero-download-btn .ic{margin:0}
 .step-num{background:var(--action)!important;background-image:none!important}
 .cta-bottom{background:var(--deep)!important;background-image:none!important;border-radius:var(--r)!important}
+
+/* Listes numérotées : numéros à l'intérieur de la colonne */
+.split ol,.texte-geo ol{padding-left:1.5em}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -994,6 +1013,7 @@ section[style*="text-align:center"]{background:var(--white);border-top:1px solid
       <ul>
         <li><a href="https://cmshosanna.com/">Accueil</a></li>
         <li><a href="https://cmshosanna.com/services">Nos services</a></li>
+        <li><a href="https://cmshosanna.com/gynecologie">Gynécologie</a></li>
         <li><a href="https://cmshosanna.com/infertilite">Infertilité</a></li>
         <li><a href="https://cmshosanna.com/pvvih">PVVIH</a></li>
         <li><a href="https://cmshosanna.com/apropos">Le centre</a></li>
@@ -1151,7 +1171,8 @@ section[style*="text-align:center"]{background:var(--white);border-top:1px solid
         <h4>Navigation</h4>
         <ul>
           <li><a href="https://cmshosanna.com/services">Nos services</a></li>
-          <li><a href="https://cmshosanna.com/infertilite">Infertilité</a></li>
+          <li><a href="https://cmshosanna.com/gynecologie">Gynécologie et grossesse</a></li>
+        <li><a href="https://cmshosanna.com/infertilite">Infertilité du couple</a></li>
           <li><a href="https://cmshosanna.com/pvvih">PVVIH</a></li>
           <li><a href="https://cmshosanna.com/blog">Blog santé</a></li>
           <li><a href="https://cmshosanna.com/contact">Contact</a></li>

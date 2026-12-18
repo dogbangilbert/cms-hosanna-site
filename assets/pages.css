@@ -103,3 +103,6 @@ section[style*="text-align:center"]{background:var(--white);border-top:1px solid
 .hero-download-btn .ic{margin:0}
 .step-num{background:var(--action)!important;background-image:none!important}
 .cta-bottom{background:var(--deep)!important;background-image:none!important;border-radius:var(--r)!important}
+
+/* Listes numérotées : numéros à l'intérieur de la colonne */
+.split ol,.texte-geo ol{padding-left:1.5em}

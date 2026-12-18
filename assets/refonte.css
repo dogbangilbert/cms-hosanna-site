@@ -130,3 +130,19 @@ header .nav-wrap{padding-left:24px;padding-right:24px}
 
 /* Invitation WhatsApp : sur téléphone, laisser la place à la bulle du chatbot (coin bas droit) */
 @media (max-width:760px){ #cms-bandeau{padding-right:76px!important} }
+
+/* En-tête sur une seule ligne dès 1280 px : le menu compte plus d'entrées (Gynécologie, Infertilité, PVVIH) */
+@media (min-width:1280px){
+  header .container.nav-wrap{max-width:none}
+  header .nav-wrap nav ul{gap:12px}
+  header .nav-wrap nav ul a{font-size:.8rem}
+}
+@media (min-width:1280px) and (max-width:1599px){
+  header .header-actions .btn.btn-outline{font-size:0;padding:10px 8px}
+  header .header-actions .btn.btn-outline .ic{font-size:18px;margin:0}
+}
+@media (min-width:1280px) and (max-width:1365px){
+  header .nav-wrap nav ul{gap:9px}
+  header .nav-wrap nav ul a{font-size:.76rem}
+  header .container.nav-wrap{padding-left:20px;padding-right:20px;gap:12px}
+}
