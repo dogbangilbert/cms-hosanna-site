@@ -7,7 +7,6 @@ const CACHE_NAME = "cms-hosanna-v8";
 const OFFLINE_URLS = [
   "/",
   "/services",
-  "/gynecologie",
   "/infertilite",
   "/pvvih",
   "/apropos",

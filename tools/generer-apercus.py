@@ -8,7 +8,7 @@ import base64, mimetypes, os, re
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://cmshosanna.com'
 PAGES = {'accueil': 'index.html', 'outils': 'outils.html', 'prostate': 'prostate.html', 'faq': 'faq.html', 'contact': 'contact.html',
-         'services': 'services.html', 'gynecologie': 'gynecologie.html', 'infertilite': 'infertilite.html', 'pvvih': 'pvvih.html',
+         'services': 'services.html', 'infertilite': 'infertilite.html', 'pvvih': 'pvvih.html',
          'apropos': 'apropos.html', 'temoignages': 'temoignages.html', 'blog': 'blog.html', 'test-sein': 'test-sein.html',
          'octobre-rose': 'octobre-rose.html', 'telecharger': 'telecharger.html', 'grossesse': 'grossesse.html',
          'laboratoire': 'laboratoire.html', 'echographie': 'echographie.html', 'teleconsultation': 'teleconsultation.html',

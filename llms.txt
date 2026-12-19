@@ -8,7 +8,6 @@ Services : médecine générale, gynécologie et maternité (suivi de grossesse,
 
 - [Accueil](https://cmshosanna.com/): présentation du centre et parcours patients
 - [Nos services](https://cmshosanna.com/services): liste complète des consultations et examens
-- [Gynécologie, grossesse et accouchement](https://cmshosanna.com/gynecologie): consultations gynécologiques, planification familiale, suivi de grossesse, accouchement
 - [Suivi de grossesse](https://cmshosanna.com/grossesse): consultations prénatales, échographies, cours prénataux gratuits, accouchement
 - [Infertilité du couple](https://cmshosanna.com/infertilite): bilan de la femme et de l'homme
 - [Échographie](https://cmshosanna.com/echographie): types d'échographies réalisées sur place et préparation
