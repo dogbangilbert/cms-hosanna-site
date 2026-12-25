@@ -1,8 +1,10 @@
 # CMS HOSANNA (Centre Médico-Social HOSANNA)
 
-> Centre médico-social privé agréé par l'État togolais (agrément 257/2022/MSHP/UA/S/CAB/SG/DGAS/DESR/DREP), situé à Attiégou, Lomé, Togo, non loin de la Gendarmerie d'Attiégou Adidomé. Ouvert 24h/24, 7j/7. Téléphone et WhatsApp : +228 90 03 83 13. Email : cmshosanna@gmail.com. Responsable médical : Assistant médical Gilbert Dogban, clinicien.
+> Centre médico-social privé agréé par l'État togolais (agrément 257/2022/MSHP/UA/S/CAB/SG/DGAS/DESR/DREP), situé à Attiégou, Lomé, Togo, non loin de la Gendarmerie d'Attiégou Adidomé. Ouvert 24h/24, 7j/7. Téléphone et WhatsApp : +228 90 03 83 13. Accueil : +228 96 65 89 89. Email : cmshosanna@gmail.com. Responsable médical : Assistant médical Gilbert Dogban, clinicien.
 
 Services : médecine générale, gynécologie et maternité (suivi de grossesse, accouchement, planification familiale), bilan d'infertilité du couple, dépistage et prise en charge du VIH, laboratoire d'analyses sur place, bilans de santé complets, échographie (obstétricale, pelvienne, abdominale, rénale, prostatique, mammaire), ECG, cardiologie, rhumatologie, santé mentale, orthophonie, kinésithérapie, vaccination, pharmacie communautaire, téléconsultation 7j/7 et soins à domicile. Partenaire du Ministère de la Santé, de l'INAM, de l'AMU et de Transvie. Note Google : 4,5/5 (43 avis, relevé de novembre 2026 ; voir la fiche Google pour la note à jour).
+
+Assurances et partenaires : INAM, AMU, Transvie, Chorus Gestion Togo, Assurance DOUMEVI.
 
 ## Pages principales
 
@@ -28,6 +30,11 @@ Services : médecine générale, gynécologie et maternité (suivi de grossesse,
 
 ## Conseils santé
 
+- [Détends-toi, ça va venir : la phrase qui fait plus mal que l'attente](https://cmshosanna.com/conseils/detends-toi-ca-va-venir-la-phrase-qui-fait-plus-mal-que-l-attente)
+- [Lundi, 8 h 05 : trois patients, trois motifs, un seul point commun](https://cmshosanna.com/conseils/lundi-8-h-05-trois-patients-trois-motifs-un-seul-point-commun)
+- [Sein qui coule du lait sans grossesse](https://cmshosanna.com/conseils/sein-qui-coule-du-lait-sans-grossesse)
+- [Curcuma : une épice qui soigne](https://cmshosanna.com/conseils/curcuma-epice-qui-soigne)
+- [Spiruline : ce que dit la science sur ses bienfaits](https://cmshosanna.com/conseils/spiruline-bienfaits)
 - [Blog santé](https://cmshosanna.com/blog): articles de l'équipe médicale (fertilité, grossesse, endométriose, IST, diabète, prostate, nutrition)
 
 ## Optional

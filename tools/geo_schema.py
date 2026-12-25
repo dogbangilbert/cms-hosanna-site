@@ -23,7 +23,6 @@ DIRECTEUR = {
     "name": "Gilbert Dogban",
     "jobTitle": "Assistant médical, clinicien, responsable médical du CMS HOSANNA",
     "worksFor": {"@id": f"{SITE}/#centre"},
-    "sameAs": ["https://twitter.com/gilbert_dogban"],
 }
 
 SERVICES = [
@@ -109,6 +108,7 @@ CENTRE = {
         {"@type": "PropertyValue", "propertyID": "CNSS", "value": "174027"},
     ],
     "employee": {"@id": f"{SITE}/#directeur"},
+    "paymentAccepted": "Espèces ; assurances INAM, AMU, Transvie, Chorus Gestion Togo, Assurance DOUMEVI",
     # Pas d'aggregateRating : Google n'affiche pas d'étoiles pour les avis qu'un établissement
     # publie sur lui-même, et une note recopiée à la main devient vite fausse.
     # La note reste visible sur les pages, avec un lien vers la fiche Google.
