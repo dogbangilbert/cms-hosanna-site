@@ -202,3 +202,28 @@ footer{color:#A9BDD1;padding:64px 0 26px;font-size:13.5px}
   .journal-foot{flex-direction:column;align-items:flex-start}
   .path{grid-template-columns:26px 1fr auto auto;gap:10px}
 }
+
+/* Lot accueil : animation orange des services, avis, Proches de vous, Pourquoi choisir */
+.hero .vie-defile{display:inline-block;background:var(--deep);color:#fff;border-radius:6px;padding:7px 14px;margin:-8px 0 14px;font-family:var(--sans,inherit);font-size:15px;font-weight:600;min-height:2.1em}
+.hero .vie-defile span{color:var(--orange);border-right-color:var(--orange)}
+.hero .motto{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-2);margin:0 0 16px}
+.hero-actions .btn-outline{border:1px solid var(--ink);color:var(--ink);background:transparent}
+.hero-actions .btn-outline img{width:20px;height:20px}
+.avis-plus{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
+.avis-plus blockquote{margin:0}
+.avis-plus blockquote p:first-child{font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.35;color:var(--paper)}
+.avis-plus .who{margin-top:16px;font-size:12.5px;color:#9FB4C9}
+.avis-plus .who b{color:#fff;font-weight:500}
+.proches{background:var(--white);border-top:1px solid var(--line)}
+.proches-panel{background:var(--deep);color:#fff;padding:36px 40px}
+.proches-panel h2{font-size:clamp(24px,2.6vw,32px);line-height:1.15;font-weight:400;color:#fff;margin:0 0 22px}
+.proches-panel ul{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;margin:0;padding:0;list-style:none}
+.proches-panel li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5;color:#DCE7F4}
+.proches-panel .ic{flex:none;width:20px;height:20px;color:var(--orange);margin-top:2px}
+.pourquoi{background:var(--paper);border-top:1px solid var(--line)}
+.pourquoi-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.pourquoi-item{display:grid;grid-template-columns:36px 1fr;column-gap:14px;padding:22px 0;border-top:1px solid var(--line)}
+.pourquoi-item .ic{width:26px;height:26px;color:var(--action);margin-top:2px}
+.pourquoi-item h3{font-family:var(--serif);font-size:20px;line-height:1.25;font-weight:400;margin:0 0 6px;color:var(--ink)}
+.pourquoi-item p{font-size:14px;line-height:1.55;color:var(--ink-2);margin:0}
+@media (max-width:900px){.avis-plus{grid-template-columns:1fr;gap:28px}.proches-panel ul{grid-template-columns:1fr}.proches-panel{padding:26px 22px}.pourquoi-grille{grid-template-columns:1fr}}

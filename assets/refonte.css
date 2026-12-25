@@ -146,3 +146,13 @@ header .nav-wrap{padding-left:24px;padding-right:24px}
   header .nav-wrap nav ul a{font-size:.76rem}
   header .container.nav-wrap{padding-left:20px;padding-right:20px;gap:12px}
 }
+
+/* Bandeau « Nos partenaires » (noms en texte, logos à venir) et slogans des pages */
+.partenaires{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0;text-align:center}
+.part-titre{font-family:var(--sans,inherit);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 18px}
+.part-liste{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin:0 0 18px;padding:0;list-style:none}
+.part-liste li{font-family:var(--serif,inherit);font-size:clamp(19px,2.2vw,24px);color:var(--ink,#0b1b33);letter-spacing:-.01em}
+.part-liste li span{color:var(--ink-3,#5b6474);font-size:.8em}
+.part-agrement{font-size:14px;color:var(--ink-2,#33405a);margin:0}
+.part-agrement .ic{width:16px;height:16px;vertical-align:-3px;margin-right:6px}
+.slogan{font-style:italic;font-weight:600;margin-top:10px}
